@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-serif: 'Cinzel', Georgia, serif;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #230305;
+    color: #ffffff;
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+.gold-text {
+  background: linear-gradient(135deg, #f9e39b 0%, #d4af37 48%, #f5d67b 75%, #b58624 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gold-button {
+  background: linear-gradient(135deg, #f5d67b 0%, #d4af37 50%, #b58624 100%);
+  box-shadow: 0 10px 30px -8px rgba(212, 175, 55, 0.55);
+}
+
+.gold-button:hover {
+  background: linear-gradient(135deg, #fae298 0%, #e0bc45 50%, #c6962e 100%);
+  box-shadow: 0 14px 36px -6px rgba(212, 175, 55, 0.7);
+}
+
+.crimson-hero-bg {
+  background:
+    radial-gradient(circle at 20% 10%, rgba(168, 20, 28, 0.55) 0%, transparent 50%),
+    radial-gradient(circle at 85% 20%, rgba(212, 175, 55, 0.16) 0%, transparent 45%),
+    linear-gradient(180deg, #4b0408 0%, #2b0305 55%, #1d0204 100%);
+}
