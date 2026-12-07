@@ -9,7 +9,6 @@ import {
   GraduationCap,
   Heart,
   Loader2,
-  Lock,
   MapPin,
   MessageCircle,
   Phone,
@@ -90,12 +89,6 @@ export default function App() {
     window.addEventListener('popstate', onPopState);
     return () => window.removeEventListener('popstate', onPopState);
   }, []);
-
-  function navigateToAdmin() {
-    window.history.pushState(null, '', '/admin');
-    setIsAdminView(true);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }
 
   function navigateToPublic() {
     window.history.pushState(null, '', '/');
@@ -732,14 +725,6 @@ export default function App() {
               <MessageCircle className="w-3.5 h-3.5 text-[#D4AF37]" />
               {CONSULTORIA_PHONE_DISPLAY}
             </a>
-            <button
-              onClick={navigateToAdmin}
-              title="Acesso Administrativo"
-              className="inline-flex items-center gap-1 text-white/35 hover:text-white/75 transition cursor-pointer"
-            >
-              <Lock className="w-3.5 h-3.5" />
-              Admin
-            </button>
           </div>
         </div>
       </footer>
