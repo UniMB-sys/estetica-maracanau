@@ -37,7 +37,9 @@ const BUS_LINES = [
   },
 ];
 
-const GOOGLE_MAPS_WALKING_URL = `https://www.google.com/maps/dir/?api=1&origin=${BUS_STOP_COORDS[0]},${BUS_STOP_COORDS[1]}&destination=${POLO_COORDS[0]},${POLO_COORDS[1]}&travelmode=walking`;
+const GOOGLE_MAPS_WALKING_URL = `https://www.google.com/maps/dir/?api=1&origin=${BUS_STOP_COORDS[0]},${BUS_STOP_COORDS[1]}&destination=${encodeURIComponent(
+  'Rua Doze, 397 - Jereissati I, Maracanaú - CE, 61900-270'
+)}&travelmode=walking`;
 
 export default function PoloRouteMap() {
   const mapContainerRef = useRef<HTMLDivElement>(null);
