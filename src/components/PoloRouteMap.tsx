@@ -4,7 +4,7 @@ import 'leaflet/dist/leaflet.css';
 import { Bus, ExternalLink, Footprints, MapPin, Navigation } from 'lucide-react';
 
 const BUS_STOP_COORDS: [number, number] = [-3.87784, -38.61836];
-const POLO_COORDS: [number, number] = [-3.876205, -38.620352];
+const POLO_COORDS: [number, number] = [-3.875885, -38.620353];
 
 const WALKING_ROUTE: [number, number][] = [
   [-3.87784, -38.61836],
@@ -15,7 +15,8 @@ const WALKING_ROUTE: [number, number][] = [
   [-3.878297, -38.619548],
   [-3.876825, -38.620115],
   [-3.876655, -38.62018],
-  [-3.876205, -38.620352],
+  [-3.875925, -38.620458],
+  [-3.875885, -38.620353],
 ];
 
 const BUS_LINES = [
@@ -104,7 +105,7 @@ export default function PoloRouteMap() {
         `<div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:12px;line-height:1.4;color:#1f2937;">
           <strong style="color:#065f46;">Parada Via Metro — Av. Carlos Jereissati (Av. V)</strong><br/>
           Linhas: Carlos Jereissati I e II, Pajuçara Shopping e Acaracuzinho Shopping.<br/>
-          <em>Caminhada de ~5 min (~390m) até o Polo.</em>
+          <em>Caminhada de ~5 min (~420m) até o Polo.</em>
         </div>`
       );
 
@@ -113,8 +114,7 @@ export default function PoloRouteMap() {
       .bindPopup(
         `<div style="font-family:'Plus Jakarta Sans',sans-serif;font-size:12px;line-height:1.4;color:#1f2937;">
           <strong style="color:#7A0C0D;">Polo UniMB Maracanaú</strong><br/>
-          Korban Grupo Educacional<br/>
-          Rua 12 — Jereissati I (Setor A), Maracanaú - CE
+          Rua Doze, 397 — Jereissati I, Maracanaú - CE
         </div>`
       );
 
@@ -193,7 +193,7 @@ export default function PoloRouteMap() {
             <div className="flex items-center gap-3 rounded-xl bg-white/5 border border-white/10 px-3.5 py-2.5">
               <div>
                 <p className="text-lg font-extrabold gold-text leading-none">~5 min a pé</p>
-                <p className="text-[11px] text-white/65 mt-1">Aproximadamente 390 metros</p>
+                <p className="text-[11px] text-white/65 mt-1">Aproximadamente 420 metros</p>
               </div>
             </div>
 
@@ -223,11 +223,11 @@ export default function PoloRouteMap() {
                   3
                 </span>
                 <span>
-                  <strong className="text-white">Chegada:</strong> prédio do{' '}
+                  <strong className="text-white">Chegada:</strong>{' '}
                   <strong className="text-[#F9E39B]">
-                    Polo UniMB Maracanaú (Korban Grupo Educacional)
-                  </strong>
-                  .
+                    Polo UniMB Maracanaú — Rua Doze, 397
+                  </strong>{' '}
+                  (Jereissati I).
                 </span>
               </li>
             </ol>

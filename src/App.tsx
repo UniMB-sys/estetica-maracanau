@@ -606,7 +606,7 @@ export default function App() {
                       Polo UniMB Maracanaú
                     </h3>
                     <p className="text-sm text-white/75 mt-1">
-                      Korban Grupo Educacional • Maracanaú - CE
+                      Rua Doze, 397 — Jereissati I, Maracanaú - CE
                     </p>
                   </div>
                 </div>
@@ -628,7 +628,7 @@ export default function App() {
 
                 <div className="flex flex-col gap-3 pt-2">
                   <a
-                    href="https://www.google.com/maps/search/?api=1&query=Korban+Grupo+Educacional+Maracanau+CE"
+                    href="https://www.google.com/maps/search/?api=1&query=-3.8758846%2C-38.6203529"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-[#D4AF37]/40 text-sm font-bold text-[#F9E39B] transition"
