@@ -20,6 +20,7 @@ import {
   User,
 } from 'lucide-react';
 import AdminPanel from './components/AdminPanel';
+import PoloRouteMap from './components/PoloRouteMap';
 
 const CONSULTORIA_PHONE_DISPLAY = '(85) 99735-0204';
 const CONSULTORIA_WHATSAPP_RAW = '5585997350204';
@@ -654,6 +655,8 @@ export default function App() {
                 </div>
               </div>
             </div>
+
+            <PoloRouteMap />
           </div>
         </section>
 
