@@ -1,8 +1,12 @@
 import React, { useEffect, useRef, useState } from 'react';
 import {
   ArrowRight,
+  Award,
+  Building2,
   CheckCircle2,
+  ExternalLink,
   Globe,
+  GraduationCap,
   Heart,
   Loader2,
   Lock,
@@ -54,6 +58,25 @@ export default function App() {
   const [error, setError] = useState<string | null>(null);
   const [submittedWhatsappUrl, setSubmittedWhatsappUrl] = useState<string | null>(null);
   const [videoPlaying, setVideoPlaying] = useState(false);
+  const [selectedPoloPhoto, setSelectedPoloPhoto] = useState(0);
+
+  const poloPhotos = [
+    {
+      src: '/media/polo-fachada-1.jpg',
+      alt: 'Fachada frontal do Polo UniMB Maracanaú — Korban Grupo Educacional',
+      label: 'Vista Frontal',
+    },
+    {
+      src: '/media/polo-fachada-2.jpg',
+      alt: 'Vista aérea e entorno do Polo UniMB Maracanaú',
+      label: 'Vista Aérea',
+    },
+    {
+      src: '/media/polo-fachada-3.jpg',
+      alt: 'Entrada principal do Polo UniMB Maracanaú',
+      label: 'Entrada Principal',
+    },
+  ];
 
   const videoRef = useRef<HTMLVideoElement>(null);
   const formSectionRef = useRef<HTMLDivElement>(null);
@@ -454,6 +477,181 @@ export default function App() {
                   Quero fazer minha Pré-Inscrição
                   <ArrowRight className="w-5 h-5" />
                 </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* LIDERANÇA & GESTÃO ACADÊMICA — LISK LOBO */}
+        <section className="py-12 sm:py-16 px-4 border-t border-[#D4AF37]/15">
+          <div className="max-w-5xl mx-auto rounded-3xl bg-gradient-to-br from-[#3d0408]/95 via-[#2a0306]/95 to-[#1b0204]/95 border border-[#D4AF37]/35 p-6 sm:p-10 shadow-2xl">
+            <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+              <div className="md:col-span-5 flex justify-center">
+                <div className="relative w-full max-w-[300px]">
+                  <div className="absolute -inset-1 rounded-[26px] bg-gradient-to-br from-[#F5D67B]/60 via-[#D4AF37]/25 to-transparent blur-sm" />
+                  <img
+                    src="/media/lisk-lobo.jpg"
+                    alt="Lisk Lobo — Fisioterapeuta, Mestre em Saúde Coletiva e Diretora do Idear Hub"
+                    className="relative w-full aspect-[3/4] object-cover object-top rounded-3xl border border-[#D4AF37]/50 shadow-2xl"
+                  />
+                </div>
+              </div>
+
+              <div className="md:col-span-7 text-center md:text-left space-y-4">
+                <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#D4AF37]/15 border border-[#D4AF37]/40 text-[11px] font-bold uppercase tracking-[0.18em] text-[#F9E39B]">
+                  <Award className="w-3.5 h-3.5 text-[#D4AF37]" />
+                  Gestão Acadêmica &amp; Liderança
+                </span>
+
+                <div>
+                  <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+                    Lisk Lobo
+                  </h2>
+                  <p className="text-sm sm:text-base font-semibold text-[#F5D67B] mt-1">
+                    Fisioterapeuta • Mestre em Saúde Coletiva • Diretora do Idear Hub
+                  </p>
+                </div>
+
+                <p className="text-sm sm:text-base text-white/85 leading-relaxed">
+                  Fisioterapeuta e Mestre em Saúde Coletiva, com{' '}
+                  <strong className="text-[#F9E39B]">20 anos no ensino superior</strong> e{' '}
+                  <strong className="text-[#F9E39B]">
+                    15 anos dedicados à gestão acadêmica de estética
+                  </strong>
+                  .
+                </p>
+
+                <p className="text-sm sm:text-base text-white/80 leading-relaxed">
+                  Está à frente do <strong className="text-white">Idear Hub</strong> como diretora,
+                  com foco em pós-graduação em saúde e estética avançada.
+                </p>
+
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+                  <div className="rounded-2xl bg-black/30 border border-[#D4AF37]/25 px-4 py-3 text-center md:text-left">
+                    <p className="text-xl font-extrabold gold-text">20 anos</p>
+                    <p className="text-xs text-white/70 mt-0.5">no ensino superior</p>
+                  </div>
+                  <div className="rounded-2xl bg-black/30 border border-[#D4AF37]/25 px-4 py-3 text-center md:text-left">
+                    <p className="text-xl font-extrabold gold-text">15 anos</p>
+                    <p className="text-xs text-white/70 mt-0.5">em gestão acadêmica de estética</p>
+                  </div>
+                  <div className="rounded-2xl bg-black/30 border border-[#D4AF37]/25 px-4 py-3 text-center md:text-left">
+                    <p className="text-base font-extrabold gold-text leading-tight">Idear Hub</p>
+                    <p className="text-xs text-white/70 mt-1">Saúde e estética avançada</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* LOCALIZAÇÃO — POLO UNIMB MARACANAÚ */}
+        <section className="py-12 sm:py-16 px-4 border-t border-[#D4AF37]/15 bg-black/20">
+          <div className="max-w-6xl mx-auto">
+            <div className="text-center max-w-2xl mx-auto mb-8">
+              <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#D4AF37]/15 border border-[#D4AF37]/40 text-[11px] font-bold uppercase tracking-[0.18em] text-[#F9E39B]">
+                <MapPin className="w-3.5 h-3.5 text-[#D4AF37]" />
+                Localização do Polo
+              </span>
+              <h2 className="text-2xl sm:text-4xl font-extrabold text-white mt-3">
+                Conheça o Polo UniMB Maracanaú
+              </h2>
+              <p className="text-sm sm:text-base text-white/75 mt-2">
+                Estrutura preparada em Maracanaú (Korban Grupo Educacional) para receber a nova
+                turma de Estética e Cosmética.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+              {/* Galeria interativa das fotos reais do prédio */}
+              <div className="lg:col-span-7 space-y-3">
+                <div className="relative aspect-[16/10] w-full rounded-3xl overflow-hidden border border-[#D4AF37]/40 bg-black/40 shadow-2xl">
+                  <img
+                    src={poloPhotos[selectedPoloPhoto].src}
+                    alt={poloPhotos[selectedPoloPhoto].alt}
+                    className="w-full h-full object-cover"
+                  />
+                  <div className="absolute bottom-3 left-3 px-3 py-1 rounded-full bg-black/70 backdrop-blur-sm border border-[#D4AF37]/40 text-xs font-semibold text-[#F9E39B]">
+                    {poloPhotos[selectedPoloPhoto].label}
+                  </div>
+                </div>
+
+                <div className="grid grid-cols-3 gap-3">
+                  {poloPhotos.map((photo, idx) => (
+                    <button
+                      key={photo.src}
+                      type="button"
+                      onClick={() => setSelectedPoloPhoto(idx)}
+                      className={`relative aspect-[16/10] rounded-2xl overflow-hidden border-2 transition cursor-pointer ${
+                        selectedPoloPhoto === idx
+                          ? 'border-[#F5D67B] shadow-lg shadow-[#D4AF37]/25'
+                          : 'border-white/15 opacity-70 hover:opacity-100'
+                      }`}
+                    >
+                      <img
+                        src={photo.src}
+                        alt={photo.alt}
+                        className="w-full h-full object-cover"
+                      />
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              {/* Card de informações do Polo */}
+              <div className="lg:col-span-5 rounded-3xl bg-[#2a0407]/90 border border-[#D4AF37]/35 p-6 sm:p-7 space-y-5 shadow-2xl">
+                <div className="flex items-start gap-3.5">
+                  <div className="w-11 h-11 rounded-2xl bg-[#D4AF37]/15 border border-[#D4AF37]/40 flex items-center justify-center text-[#F5D67B] shrink-0">
+                    <Building2 className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <p className="text-xs font-bold uppercase tracking-wider text-[#F5D67B]">
+                      Unidade Presencial
+                    </p>
+                    <h3 className="text-xl font-extrabold text-white mt-0.5">
+                      Polo UniMB Maracanaú
+                    </h3>
+                    <p className="text-sm text-white/75 mt-1">
+                      Korban Grupo Educacional • Maracanaú - CE
+                    </p>
+                  </div>
+                </div>
+
+                <div className="space-y-3 pt-2 border-t border-white/10 text-sm text-white/80">
+                  <div className="flex items-center gap-2.5">
+                    <GraduationCap className="w-4 h-4 text-[#D4AF37] shrink-0" />
+                    <span>Novo curso superior de Estética e Cosmética</span>
+                  </div>
+                  <div className="flex items-center gap-2.5">
+                    <MapPin className="w-4 h-4 text-[#D4AF37] shrink-0" />
+                    <span>Fácil acesso em Maracanaú — Região Metropolitana de Fortaleza</span>
+                  </div>
+                  <div className="flex items-center gap-2.5">
+                    <MessageCircle className="w-4 h-4 text-[#D4AF37] shrink-0" />
+                    <span>Consultoria Educacional: {CONSULTORIA_PHONE_DISPLAY}</span>
+                  </div>
+                </div>
+
+                <div className="flex flex-col gap-3 pt-2">
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=Korban+Grupo+Educacional+Maracanau+CE"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-[#D4AF37]/40 text-sm font-bold text-[#F9E39B] transition"
+                  >
+                    <MapPin className="w-4 h-4" />
+                    Abrir localização no Google Maps
+                    <ExternalLink className="w-3.5 h-3.5" />
+                  </a>
+
+                  <button
+                    onClick={scrollToForm}
+                    className="w-full gold-button text-[#2b0305] font-extrabold text-sm px-5 py-3.5 rounded-xl flex items-center justify-center gap-2 cursor-pointer"
+                  >
+                    Garantir minha Pré-Inscrição
+                    <ArrowRight className="w-4 h-4" />
+                  </button>
+                </div>
               </div>
             </div>
           </div>
