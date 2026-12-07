@@ -20,6 +20,7 @@ import {
   User,
 } from 'lucide-react';
 import AdminPanel from './components/AdminPanel';
+import LiskPortrait from './components/LiskPortrait';
 import PoloRouteMap from './components/PoloRouteMap';
 
 const CONSULTORIA_PHONE_DISPLAY = '(85) 99735-0204';
@@ -488,14 +489,7 @@ export default function App() {
           <div className="max-w-5xl mx-auto rounded-3xl bg-gradient-to-br from-[#3d0408]/95 via-[#2a0306]/95 to-[#1b0204]/95 border border-[#D4AF37]/35 p-6 sm:p-10 shadow-2xl">
             <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
               <div className="md:col-span-5 flex justify-center">
-                <div className="relative w-full max-w-[300px]">
-                  <div className="absolute -inset-1 rounded-[26px] bg-gradient-to-br from-[#F5D67B]/60 via-[#D4AF37]/25 to-transparent blur-sm" />
-                  <img
-                    src="/media/lisk-lobo.jpg"
-                    alt="Lisk Lobo — Fisioterapeuta, Mestre em Saúde Coletiva e Diretora do Idear Hub"
-                    className="relative w-full aspect-[3/4] object-cover object-top rounded-3xl border border-[#D4AF37]/50 shadow-2xl"
-                  />
-                </div>
+                <LiskPortrait />
               </div>
 
               <div className="md:col-span-7 text-center md:text-left space-y-4">
