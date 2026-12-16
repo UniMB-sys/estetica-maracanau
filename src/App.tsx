@@ -2,12 +2,15 @@ import React, { useEffect, useRef, useState } from 'react';
 import {
   ArrowRight,
   Award,
+  BookOpen,
   Building2,
   CheckCircle2,
   ExternalLink,
+  FlaskConical,
   Globe,
   GraduationCap,
   Heart,
+  Laptop,
   Loader2,
   MapPin,
   MessageCircle,
@@ -161,6 +164,51 @@ export default function App() {
     }
   }
 
+  const firstSemesterSubjects = [
+    {
+      name: 'Morfofisiologia Humana',
+      hours: '70h',
+      badge: '37h Prática em Laboratório',
+      detail: 'Laboratório da Área da Saúde II (Morfofisiologia Humana) • 30h ao vivo • 3h prova presencial',
+      hasLab: true,
+    },
+    {
+      name: 'Química Cosmética e Fundamentos de Cosmetologia',
+      hours: '70h',
+      badge: '37h Prática em Laboratório',
+      detail: 'Laboratório da Área da Saúde I (Bioquímica e Microscopia) • 30h ao vivo • 3h prova presencial',
+      hasLab: true,
+    },
+    {
+      name: 'Massoterapia e Técnicas Manuais Estéticas',
+      hours: '60h',
+      badge: '37h Lab. + 20h Presencial',
+      detail: 'Laboratório Específico de Estética • 20h teórica presencial • 3h prova presencial',
+      hasLab: true,
+    },
+    {
+      name: 'Biossegurança e Vigilância Sanitária',
+      hours: '60h',
+      badge: 'AVA + Prova Presencial',
+      detail: '57h conteúdo digital (AVA) • 3h avaliação presencial no polo',
+      hasLab: false,
+    },
+    {
+      name: 'Modelo de Negócios e Empreendedorismo em Estética',
+      hours: '60h',
+      badge: 'Aulas ao Vivo + AVA',
+      detail: '30h teórica ao vivo (síncrono) • 27h AVA • 3h prova presencial',
+      hasLab: false,
+    },
+    {
+      name: 'Educar para Aprender a Distância e Mercado Profissional',
+      hours: '30h',
+      badge: 'AVA + Prova Presencial',
+      detail: '28h conteúdo digital (AVA) • 2h avaliação presencial no polo',
+      hasLab: false,
+    },
+  ];
+
   const highlights = [
     {
       icon: Sparkles,
@@ -258,9 +306,13 @@ export default function App() {
               </p>
 
               <div className="mt-6 flex flex-wrap items-center justify-center lg:justify-start gap-3 text-xs sm:text-sm text-white/80">
+                <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#D4AF37]/15 border border-[#D4AF37]/40 text-[#F9E39B] font-semibold">
+                  <GraduationCap className="w-4 h-4 text-[#F5D67B]" />
+                  Semipresencial • Turma 2027.1
+                </span>
                 <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/8 border border-white/12">
                   <CheckCircle2 className="w-4 h-4 text-[#F5D67B]" />
-                  Lista prioritária de lançamento
+                  111h de prática em laboratório no 1º sem.
                 </span>
                 <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/8 border border-white/12">
                   <CheckCircle2 className="w-4 h-4 text-[#F5D67B]" />
@@ -476,6 +528,137 @@ export default function App() {
           </div>
         </section>
 
+        {/* MODALIDADE SEMIPRESENCIAL & GRADE DO 1º SEMESTRE (2027.1) */}
+        <section className="py-12 sm:py-16 px-4 border-t border-[#D4AF37]/15">
+          <div className="max-w-6xl mx-auto space-y-8">
+            <div className="text-center max-w-3xl mx-auto">
+              <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#D4AF37]/15 border border-[#D4AF37]/40 text-[11px] font-bold uppercase tracking-[0.18em] text-[#F9E39B]">
+                <BookOpen className="w-3.5 h-3.5 text-[#D4AF37]" />
+                Formato Semipresencial • Implantação 2027.1
+              </span>
+              <h2 className="text-2xl sm:text-4xl font-extrabold text-white mt-3 leading-tight">
+                Prática real em laboratório desde o 1º semestre
+              </h2>
+              <p className="text-sm sm:text-base text-white/75 mt-2 leading-relaxed">
+                Estruturado conforme a <strong className="text-white">Portaria MEC nº 378/2025</strong>,
+                combinando atividades presenciais no polo, laboratórios especializados, aulas ao
+                vivo e flexibilidade no ambiente digital (AVA).
+              </p>
+            </div>
+
+            {/* Cards de resumo do formato */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div className="rounded-2xl bg-gradient-to-br from-[#450509]/90 to-[#240305]/95 border border-[#D4AF37]/35 p-5 flex items-start gap-3.5">
+                <div className="w-11 h-11 rounded-xl bg-[#D4AF37]/15 border border-[#D4AF37]/40 flex items-center justify-center text-[#F5D67B] shrink-0">
+                  <FlaskConical className="w-5 h-5" />
+                </div>
+                <div>
+                  <p className="text-2xl font-extrabold gold-text leading-none">111 horas</p>
+                  <p className="text-sm font-bold text-white mt-1">Prática em Laboratórios</p>
+                  <p className="text-xs text-white/70 mt-1">
+                    Morfofisiologia Humana, Bioquímica e Microscopia e Laboratório Específico de
+                    Estética.
+                  </p>
+                </div>
+              </div>
+
+              <div className="rounded-2xl bg-gradient-to-br from-[#450509]/90 to-[#240305]/95 border border-[#D4AF37]/35 p-5 flex items-start gap-3.5">
+                <div className="w-11 h-11 rounded-xl bg-[#D4AF37]/15 border border-[#D4AF37]/40 flex items-center justify-center text-[#F5D67B] shrink-0">
+                  <Laptop className="w-5 h-5" />
+                </div>
+                <div>
+                  <p className="text-2xl font-extrabold gold-text leading-none">Semipresencial</p>
+                  <p className="text-sm font-bold text-white mt-1">Flexibilidade com Prática</p>
+                  <p className="text-xs text-white/70 mt-1">
+                    Aulas presenciais e avaliações no polo, 90h de encontros ao vivo e 112h no AVA.
+                  </p>
+                </div>
+              </div>
+
+              <div className="rounded-2xl bg-gradient-to-br from-[#450509]/90 to-[#240305]/95 border border-[#D4AF37]/35 p-5 flex items-start gap-3.5">
+                <div className="w-11 h-11 rounded-xl bg-[#D4AF37]/15 border border-[#D4AF37]/40 flex items-center justify-center text-[#F5D67B] shrink-0">
+                  <GraduationCap className="w-5 h-5" />
+                </div>
+                <div>
+                  <p className="text-2xl font-extrabold gold-text leading-none">350 horas</p>
+                  <p className="text-sm font-bold text-white mt-1">Matriz do 1º Semestre</p>
+                  <p className="text-xs text-white/70 mt-1">
+                    6 disciplinas completas unindo saúde, cosmetologia, prática estética e negócios.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* Grade do 1º Semestre */}
+            <div className="rounded-3xl bg-[#2a0407]/90 border border-[#D4AF37]/35 p-5 sm:p-8 shadow-2xl">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-5 mb-5 border-b border-white/10">
+                <div>
+                  <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#F5D67B]">
+                    Matriz Curricular • Turma 2027.1
+                  </p>
+                  <h3 className="text-xl sm:text-2xl font-extrabold text-white mt-0.5">
+                    Disciplinas do 1º Semestre
+                  </h3>
+                </div>
+                <span className="inline-flex items-center self-start sm:self-auto px-3 py-1 rounded-full bg-white/8 border border-[#D4AF37]/35 text-xs font-bold text-[#F9E39B]">
+                  CH Total: 350h
+                </span>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                {firstSemesterSubjects.map((subject, idx) => (
+                  <div
+                    key={subject.name}
+                    className="rounded-2xl bg-black/30 border border-white/10 hover:border-[#D4AF37]/45 p-4 sm:p-5 transition flex flex-col justify-between gap-3"
+                  >
+                    <div className="flex items-start justify-between gap-3">
+                      <div className="flex items-start gap-2.5">
+                        <span className="w-6 h-6 rounded-lg bg-[#D4AF37]/15 border border-[#D4AF37]/35 text-[#F5D67B] text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">
+                          {idx + 1}
+                        </span>
+                        <h4 className="font-bold text-sm sm:text-base text-white leading-snug">
+                          {subject.name}
+                        </h4>
+                      </div>
+                      <span className="px-2.5 py-1 rounded-lg bg-[#D4AF37]/15 border border-[#D4AF37]/35 text-xs font-extrabold text-[#F9E39B] shrink-0">
+                        {subject.hours}
+                      </span>
+                    </div>
+
+                    <div className="space-y-1.5 pl-8">
+                      <span
+                        className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold ${
+                          subject.hasLab
+                            ? 'bg-emerald-500/15 border border-emerald-400/35 text-emerald-300'
+                            : 'bg-white/8 border border-white/15 text-white/80'
+                        }`}
+                      >
+                        {subject.hasLab && <FlaskConical className="w-3 h-3" />}
+                        {subject.badge}
+                      </span>
+                      <p className="text-xs text-white/65 leading-relaxed">{subject.detail}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              <div className="mt-7 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p className="text-xs sm:text-sm text-white/75 text-center sm:text-left">
+                  Garanta sua pré-inscrição gratuita para receber condições especiais da{' '}
+                  <strong className="text-[#F9E39B]">Turma 2027.1</strong>.
+                </p>
+                <button
+                  onClick={scrollToForm}
+                  className="gold-button text-[#2b0305] font-extrabold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 cursor-pointer w-full sm:w-auto shrink-0"
+                >
+                  Garantir vaga na Turma 2027.1
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* LIDERANÇA & GESTÃO ACADÊMICA — LISK LOBO */}
         <section className="py-12 sm:py-16 px-4 border-t border-[#D4AF37]/15">
           <div className="max-w-5xl mx-auto rounded-3xl bg-gradient-to-br from-[#3d0408]/95 via-[#2a0306]/95 to-[#1b0204]/95 border border-[#D4AF37]/35 p-6 sm:p-10 shadow-2xl">
@@ -614,7 +797,7 @@ export default function App() {
                 <div className="space-y-3 pt-2 border-t border-white/10 text-sm text-white/80">
                   <div className="flex items-center gap-2.5">
                     <GraduationCap className="w-4 h-4 text-[#D4AF37] shrink-0" />
-                    <span>Novo curso superior de Estética e Cosmética</span>
+                    <span>Estética e Cosmética • Semipresencial (Turma 2027.1)</span>
                   </div>
                   <div className="flex items-center gap-2.5">
                     <MapPin className="w-4 h-4 text-[#D4AF37] shrink-0" />
